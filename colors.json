@@ -131,6 +131,14 @@
         "color": "#0080ff",
         "url": "https://github.com/trending?l=ArkTS"
     },
+    "ARM Assembly": {
+        "color": "#eeeebb",
+        "url": "https://github.com/trending?l=ARM-Assembly"
+    },
+    "Artistic Style Configuration": {
+        "color": "#8ea8ff",
+        "url": "https://github.com/trending?l=Artistic-Style-Configuration"
+    },
     "AsciiDoc": {
         "color": "#73a0c5",
         "url": "https://github.com/trending?l=AsciiDoc"
@@ -214,6 +222,10 @@
     "Batchfile": {
         "color": "#C1F12E",
         "url": "https://github.com/trending?l=Batchfile"
+    },
+    "BBC BASIC": {
+        "color": "#004499",
+        "url": "https://github.com/trending?l=BBC-BASIC"
     },
     "BBCode": {
         "color": "#CAFF42",
@@ -491,6 +503,10 @@
         "color": "#B5314C",
         "url": "https://github.com/trending?l=Common-Workflow-Language"
     },
+    "Compact": {
+        "color": "#3d6bfc",
+        "url": "https://github.com/trending?l=Compact"
+    },
     "Component Pascal": {
         "color": "#B0CE4E",
         "url": "https://github.com/trending?l=Component-Pascal"
@@ -595,9 +611,17 @@
         "color": "#d3d3d3",
         "url": "https://github.com/trending?l=Daslang"
     },
+    "DataFlex": {
+        "color": "#ff5f1f",
+        "url": "https://github.com/trending?l=DataFlex"
+    },
     "DataWeave": {
         "color": "#003a52",
         "url": "https://github.com/trending?l=DataWeave"
+    },
+    "DAX": {
+        "color": "#F7E17C",
+        "url": "https://github.com/trending?l=DAX"
     },
     "Debian Package Control File": {
         "color": "#D70751",
@@ -606,6 +630,10 @@
     "DenizenScript": {
         "color": "#FBEE96",
         "url": "https://github.com/trending?l=DenizenScript"
+    },
+    "Device Modeling Language": {
+        "color": "#0068B5",
+        "url": "https://github.com/trending?l=Device-Modeling-Language"
     },
     "Dhall": {
         "color": "#dfafff",
@@ -726,6 +754,10 @@
     "EmberScript": {
         "color": "#FFF4F3",
         "url": "https://github.com/trending?l=EmberScript"
+    },
+    "env-spec": {
+        "color": "#f59956",
+        "url": "https://github.com/trending?l=env-spec"
     },
     "EQ": {
         "color": "#a78649",
@@ -1179,6 +1211,10 @@
         "color": "#3a6be0",
         "url": "https://github.com/trending?l=ImHex-Pattern-Language"
     },
+    "Indent Profile": {
+        "color": "#54463a",
+        "url": "https://github.com/trending?l=Indent-Profile"
+    },
     "Inform 7": {
         "color": null,
         "url": "https://github.com/trending?l=Inform-7"
@@ -1531,6 +1567,10 @@
         "color": null,
         "url": "https://github.com/trending?l=LoomScript"
     },
+    "lsFusion": {
+        "color": "#2DC1F7",
+        "url": "https://github.com/trending?l=lsFusion"
+    },
     "LSL": {
         "color": "#3d9970",
         "url": "https://github.com/trending?l=LSL"
@@ -1542,6 +1582,10 @@
     "Luau": {
         "color": "#00A2FF",
         "url": "https://github.com/trending?l=Luau"
+    },
+    "Lumerical Script": {
+        "color": null,
+        "url": "https://github.com/trending?l=Lumerical-Script"
     },
     "M": {
         "color": null,
@@ -1570,6 +1614,10 @@
     "Mako": {
         "color": "#7e858d",
         "url": "https://github.com/trending?l=Mako"
+    },
+    "Maple": {
+        "color": "#00476d",
+        "url": "https://github.com/trending?l=Maple"
     },
     "Markdown": {
         "color": "#083fa1",
@@ -1796,7 +1844,7 @@
         "url": "https://github.com/trending?l=NewLisp"
     },
     "Nextflow": {
-        "color": "#3ac486",
+        "color": "#0DC09D",
         "url": "https://github.com/trending?l=Nextflow"
     },
     "Nginx": {
@@ -2062,6 +2110,10 @@
     "Pkl": {
         "color": "#6b9543",
         "url": "https://github.com/trending?l=Pkl"
+    },
+    "PL/I": {
+        "color": "#0f62fe",
+        "url": "https://github.com/trending?l=PL/I"
     },
     "PlantUML": {
         "color": "#fbbd16",
@@ -2463,6 +2515,10 @@
         "color": null,
         "url": "https://github.com/trending?l=Sieve"
     },
+    "Silverstripe Templates": {
+        "color": "#005AE1",
+        "url": "https://github.com/trending?l=Silverstripe-Templates"
+    },
     "Simple File Verification": {
         "color": "#C9BFED",
         "url": "https://github.com/trending?l=Simple-File-Verification"
@@ -2474,6 +2530,14 @@
     "SIP": {
         "color": "#4E8D83",
         "url": "https://github.com/trending?l=SIP"
+    },
+    "Skip": {
+        "color": "#9b278f",
+        "url": "https://github.com/trending?l=Skip"
+    },
+    "Skript": {
+        "color": "#FF9800",
+        "url": "https://github.com/trending?l=Skript"
     },
     "Slang": {
         "color": "#1fbec9",
@@ -2851,6 +2915,10 @@
         "color": "#518ef8",
         "url": "https://github.com/trending?l=Verse"
     },
+    "Veryl": {
+        "color": "#27a357",
+        "url": "https://github.com/trending?l=Veryl"
+    },
     "Vespa Schema Definition": {
         "color": "#61D790",
         "url": "https://github.com/trending?l=Vespa-Schema-Definition"
@@ -2870,6 +2938,10 @@
     "Vim Snippet": {
         "color": "#199f4b",
         "url": "https://github.com/trending?l=Vim-Snippet"
+    },
+    "Vim9 Script": {
+        "color": "#007030",
+        "url": "https://github.com/trending?l=Vim9-Script"
     },
     "Visual Basic .NET": {
         "color": "#945db7",
