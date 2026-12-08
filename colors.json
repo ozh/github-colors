@@ -451,6 +451,10 @@
         "color": "#00A300",
         "url": "https://github.com/trending?l=CLIPS"
     },
+    "CLLE": {
+        "color": "#00C0C0",
+        "url": "https://github.com/trending?l=CLLE"
+    },
     "Clojure": {
         "color": "#db5855",
         "url": "https://github.com/trending?l=Clojure"
@@ -1110,6 +1114,10 @@
     "HiveQL": {
         "color": "#dce200",
         "url": "https://github.com/trending?l=HiveQL"
+    },
+    "HLASM": {
+        "color": "#2ba84a",
+        "url": "https://github.com/trending?l=HLASM"
     },
     "HLSL": {
         "color": "#aace60",
@@ -2532,7 +2540,7 @@
         "url": "https://github.com/trending?l=SIP"
     },
     "Skip": {
-        "color": "#9b278f",
+        "color": "#dea584",
         "url": "https://github.com/trending?l=Skip"
     },
     "Skript": {
